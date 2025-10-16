@@ -1,0 +1,13 @@
+.rodape{
+    background-color: var(--preto);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rodape h3{
+   color: var(--branco); 
+   font-size: 18px;
+   padding: 33px 0;
+   font-weight: 400;
+}
